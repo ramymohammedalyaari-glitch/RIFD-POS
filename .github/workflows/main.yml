@@ -30,6 +30,9 @@ jobs:
       - name: تحميل المكتبات (Packages)
         run: flutter pub get
 
+      - name: توليد ملفات قاعدة البيانات والأكواد المولدة
+        run: dart run build_runner build --delete-conflicting-outputs
+
       - name: بناء ملف APK
         run: flutter build apk --release
 
